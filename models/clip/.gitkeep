@@ -1,0 +1,2 @@
+# Place CLIP models here (.safetensors)
+# Used for text encoding in some model architectures

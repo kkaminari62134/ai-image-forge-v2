@@ -1,0 +1,2 @@
+# Place ESRGAN/upscaler models here (.pth)
+# Used for image upscaling (e.g., 4x-UltraSharp, RealESRGAN)

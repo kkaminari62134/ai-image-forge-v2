@@ -1,0 +1,2 @@
+# Place textual inversion embeddings here (.safetensors or .pt)
+# Used for learned concepts and negative embeddings (e.g., EasyNegative)

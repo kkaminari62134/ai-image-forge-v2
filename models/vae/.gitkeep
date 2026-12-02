@@ -1,0 +1,2 @@
+# Place VAE models here (.safetensors or .pt)
+# Recommended: sdxl-vae-fp16-fix for SDXL models

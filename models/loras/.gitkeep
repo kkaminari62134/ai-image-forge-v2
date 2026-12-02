@@ -1,0 +1,2 @@
+# Place LoRA models here (.safetensors)
+# These are lightweight fine-tune adapters for style/subject control

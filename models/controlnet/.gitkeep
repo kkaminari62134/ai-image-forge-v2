@@ -1,0 +1,2 @@
+# Place ControlNet models here (.safetensors or .pth)
+# Used for structural guidance (pose, depth, canny, etc.)

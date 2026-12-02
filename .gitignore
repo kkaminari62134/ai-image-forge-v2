@@ -1,0 +1,17 @@
+# Local config (copy from .env.example)
+.env
+
+# Runtime data: keep folder skeleton, ignore contents
+models/**
+!models/**/
+!models/**/.gitkeep
+outputs/**
+!outputs/.gitkeep
+config/*
+!config/.gitkeep
+extensions/*
+!extensions/.gitkeep
+
+# Reference images, partial downloads
+example_images/
+*.crdownload
